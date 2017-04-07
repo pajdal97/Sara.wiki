@@ -27,5 +27,5 @@ Slouží pro vypsání hodnot u objektu.<br>
 ## Error codes
 `undefined_find` - Nebyl zadán identifikátor položky<br>
 `undefined_find_type` - Nebyl zadán typ podle kterého se položka vyhledá {id|name|type|recently_update}<br>
-`wrong_value` - Špatně zadaný status objektu
-`undefined_type` - Špatně zadaný typ objektu
+`wrong_value` - Špatně zadaný status objektu<br>
+`undefined_type` - Špatně zadaný typ objektu<br>
